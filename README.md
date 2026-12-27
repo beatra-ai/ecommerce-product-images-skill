@@ -14,7 +14,7 @@ Turn real product photos and confirmed SKU facts into a matching ecommerce image
 | **What it does** | Turn verified SKU facts and product photos into a cohesive ecommerce image set with a hero image, feature visuals, lifestyle scenes, size views, and in-box images. |
 | **Models** | Qwen Image 3.0, Qwen Image 2.0 Fast, MiniMax H3 Image, Qwen Image 3.0 Pro, Wan Image 2.7 Fast, Qwen Image 2.0 Pro, Wan Image 2.7 Pro, GPT Image 2.5 Flare, GPT Image 2.5 Sunburst, GPT Image 2, Gemini Nano Banana 3 |
 | **Requirements** | Python 3.10+ and an agent that loads `SKILL.md` |
-| **Cost** | Free to install. Each render uses credits on your Beatra account, and paid steps run only when you ask for that exact render or approve its card. |
+| **Cost** | Free to install. New Beatra accounts include 600 starter credits (no card required, non-expiring). One-time purchases with no auto-renewal: Starter $9.90 (17,000 credits, 30 days) or non-expiring top-up packs from $5 (7,500 credits). Paid steps run only when you ask for that render or approve its price card. |
 | **Works with** | Claude Code, Cursor, Codex, Windsurf, Cline, OpenClaw |
 
 <p align="center"><img src="assets/hero.webp" width="800" alt="A four-image listing set for a fictional NORTHLOOP 750 ml insulated bottle in matte sage (white-background hero, cap-and-neck detail, desk lifestyle scene, and in-box view), each made from the same source product photo. AI-generated with Beatra."></p>
@@ -30,6 +30,12 @@ This repository is published automatically from [beatra-ai/beatra-skills](https:
 Also known as `ecommerce-product-images` (installed under the Beatra slug `ecommerce-listing-image-set`).
 
 ## Install
+
+Connect Beatra's remote MCP server directly (browser sign-in with standard MCP OAuth, or [device authorization](https://docs.beatra.ai/en/docs/agent-connect?utm_source=github&utm_medium=flagship&utm_campaign=ecommerce-product-images-skill) on SSH/containers):
+
+```bash
+claude mcp add --transport http beatra https://mcp.beatra.ai/mcp
+```
 
 With the [`skills`](https://skills.sh) CLI:
 

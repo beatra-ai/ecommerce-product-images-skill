@@ -14,7 +14,7 @@
 | **能做什么** | 基于真实商品照片和已确认 SKU 信息，一次规划并制作主图、卖点图、场景图、尺寸展示和包装清单图。 |
 | **底层模型** | Qwen Image 3.0、Qwen Image 2.0 Fast、MiniMax H3 Image、Qwen Image 3.0 Pro、Wan Image 2.7 Fast、Qwen Image 2.0 Pro、Wan Image 2.7 Pro、GPT Image 2.5 Flare、GPT Image 2.5 Sunburst、GPT Image 2、Gemini Nano Banana 3 |
 | **运行要求** | Python 3.10+，以及能加载 `SKILL.md` 的 Agent |
-| **费用** | 安装免费。每次生成消耗 Beatra 账号积分，只有你明确要求这次生成或批准确认卡后才会付费。 |
+| **费用** | 安装免费。Beatra 新账号赠送 600 初始积分（不过期）。支持单次购买、不自动续费（国际站 Starter $9.90 含 17,000 积分/30 天，加量包 $5 起永不过期；中国站 ¥29 起）。仅在你明确要求该次生成或批准确认卡后才扣费。 |
 | **支持的 Agent** | Claude Code、Cursor、Codex、Windsurf、Cline、OpenClaw |
 
 <p align="center"><img src="assets/hero.webp" width="800" alt="虚构品牌 NORTHLOOP 750 ml 哑光鼠尾草绿保温瓶的四张商品图组（白底主图、瓶盖与瓶颈细节、书桌生活场景、开箱图），均以同一张商品原图为参考生成。由 Beatra AI 生成。"></p>
@@ -30,6 +30,12 @@
 该 Skill 也常被称为 `ecommerce-product-images`（安装名为 `ecommerce-listing-image-set`）。
 
 ## 安装
+
+直接连接 Beatra 远程 MCP 服务（支持标准 MCP OAuth 浏览器登录授权，SSH/容器环境可用[设备码连接](https://docs.beatra.cn/zh/docs/agent-connect?utm_source=github&utm_medium=flagship&utm_campaign=ecommerce-product-images-skill)）：
+
+```bash
+claude mcp add --transport http beatra https://mcp.beatra.ai/mcp
+```
 
 使用 [`skills`](https://skills.sh) CLI：
 
